@@ -5,7 +5,7 @@
     "name": "CYBER ARBAB"
   },
   "metadata": {
-    "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common LLM coding mistakes (original credit: Andrej Karpathy observations; original repo by forrestchang).",
+    "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common AI mistakes in video editing and graphic design (original credit: Andrej Karpathy behavioral clarity principles; original repo by forrestchang).",
     "version": "1.1.0",
     "platform": "BOLTAI"
   },
@@ -13,7 +13,7 @@
     {
       "name": "cyber-arbab-karpathy-skills",
       "source": "./",
-      "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common LLM coding mistakes: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution. Original credit preserved.",
+      "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common AI mistakes in video editing and graphic design: Think Before Creating, Simplicity First, Surgical Changes, Goal-Driven Execution. Original credit preserved.",
       "version": "1.1.0",
       "author": {
         "name": "CYBER ARBAB"
@@ -34,3 +34,4 @@
     }
   ]
 }
+

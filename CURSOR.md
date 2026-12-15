@@ -1,15 +1,15 @@
 # Using This Pack in Cursor (and Other AI Tools)
 
 > **Reverse Engineered & Extended by CYBER ARBAB**  
-> Original credit preserved: Andrej Karpathy observations + original repo by forrestchang.
+> Original credit preserved: Andrej Karpathy behavioral clarity principles (adapted) + original repo by forrestchang.
 
-This repo ships the same behavioral guidelines in multiple formats so you can use them across AI coding tools.
+This repo ships the same **video editing + graphic design** behavioral guidelines in multiple formats for use across AI tools.
 
 ## Cursor (this repo)
 
 1. Open this folder in Cursor.
 2. The project rule is already committed: [`.cursor/rules/karpathy-guidelines.mdc`](.cursor/rules/karpathy-guidelines.mdc) (`alwaysApply: true`).
-3. Confirm in **Settings → Rules** (or the project rules UI) that `karpathy-guidelines` is active.
+3. Confirm in **Settings → Rules** (or the project rules UI) that the rule is active.
 
 ## Use in Another Cursor Project
 
@@ -17,7 +17,7 @@ Copy `.cursor/rules/karpathy-guidelines.mdc` into the target project’s `.curso
 
 ## Use in Other AI Tools
 
-- **Claude / Claude Code / most instruction-based agents:** use [`CLAUDE.md`](CLAUDE.md)
+- **Claude / instruction-based agents:** use [`CLAUDE.md`](CLAUDE.md)
 - **Skill-based systems:** use [`skills/karpathy-guidelines/SKILL.md`](skills/karpathy-guidelines/SKILL.md)
 - **Plugin ecosystems:** use the matching folder in this repo (for example `.MUSE-plugin`, `.CHATGPT-plugin`, `.GEMINI-plugin`, `.OPENCODE-plugin`, etc.)
 - **Full platform/model list:** see [`AI-PLUGINS.md`](AI-PLUGINS.md)
@@ -32,5 +32,5 @@ When changing the four principles, keep these aligned:
 
 ## Notes
 
-- Cursor does not read `.claude-plugin/` or `CLAUDE.md` automatically by default; it uses `.cursor/rules/`.
-- Claude Code can use the plugin flow described in [`README.md`](README.md), or a project-level `CLAUDE.md`.
+- Cursor uses `.cursor/rules/` (not `.claude-plugin/` or `CLAUDE.md` automatically by default).
+- This edition is tuned for video editing and graphic design deliverables (logos, thumbnails, social graphics, video exports).

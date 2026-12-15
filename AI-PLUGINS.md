@@ -1,9 +1,9 @@
 # AI Plugins / Platforms / Models (CYBER ARBAB Edition)
 
 > Reverse Engineered & Extended by **CYBER ARBAB**  
-> Original credit preserved: Andrej Karpathy (observations) + forrestchang (original repo)
+> Original credit preserved: Andrej Karpathy (behavioral clarity principles, adapted) + forrestchang (original repo)
 
-This file lists all supported AI plugins, platforms, clients, IDE agents, and model targets for this skill/guidelines pack.
+This file lists all supported AI plugins, platforms, clients, IDE agents, and model targets for this **video editing + graphic design** guidelines/skills pack.
 
 ## Web & Desktop AI Apps
 
@@ -79,4 +79,4 @@ This file lists all supported AI plugins, platforms, clients, IDE agents, and mo
 
 ## Usage Note
 
-Apply the same four behavioral principles (`Think Before Coding`, `Simplicity First`, `Surgical Changes`, `Goal-Driven Execution`) across all listed platforms/agents/models. Use the platform's native rules/skills/instructions mechanism to load `CLAUDE.md` or `SKILL.md`.
+Apply the same four behavioral principles (`Think Before Creating`, `Simplicity First`, `Surgical Changes`, `Goal-Driven Execution`) across all listed platforms/agents/models. Use the platform's native rules/skills/instructions mechanism to load `CLAUDE.md` or `SKILL.md`.

@@ -1,7 +1,7 @@
 ﻿{
   "name": "cyber-arbab-karpathy-skills",
   "platform": "OPENCLAW",
-  "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common LLM coding mistakes (original credit: Andrej Karpathy observations; original repo by forrestchang). Expanded for all major AI apps, IDEs, CLI agents, and models.",
+  "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common AI mistakes in video editing and graphic design (original credit: Andrej Karpathy behavioral clarity principles; original repo by forrestchang). Expanded for all major AI apps, IDEs, CLI agents, and models.",
   "version": "1.1.0",
   "author": {
     "name": "CYBER ARBAB"
@@ -21,3 +21,4 @@
   ],
   "skills": ["./skills/karpathy-guidelines"]
 }
+

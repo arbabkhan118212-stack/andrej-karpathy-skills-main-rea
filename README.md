@@ -1,10 +1,10 @@
-# CYBER ARBAB — Karpathy AI Coding Guidelines (Reverse Engineered Edition)
+# CYBER ARBAB — AI Video & Graphic Design Guidelines (Reverse Engineered Edition)
 
 > **Reverse Engineered & Extended by CYBER ARBAB**  
-> **Original credit preserved:** [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls • Original repo: [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) • [X: @jiayuan_jy](https://x.com/jiayuan_jy)  
-> This edition keeps full original credit and extends the package for broad AI app/IDE/CLI/model/plugin coverage.
+> **Original credit preserved:** Andrej Karpathy behavioral clarity principles (adapted) • Original repo: [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) • [X: @jiayuan_jy](https://x.com/jiayuan_jy)  
+> This edition keeps original credit and rebuilds the system for **video editing, graphic design, logos, thumbnails, social creatives, and video production workflows**.
 
-A universal, high-signal guideline pack that makes AI coding agents behave better: **less guessing, less bloat, fewer accidental edits, more verified results**.
+A universal, high-signal guideline pack that makes AI creative assistants behave better: **less guesswork, less clutter, fewer accidental edits, more deliverable-ready outputs**.
 
 English | [简体中文](./README.zh.md)
 
@@ -12,79 +12,78 @@ English | [简体中文](./README.zh.md)
 
 ## What This Is
 
-This repo packages four battle-tested behavioral rules for LLM coding agents into a format you can drop into almost any AI workflow:
+This repo packages four practical behavioral rules for AI-assisted creative work into formats you can use across AI tools:
 
 - **Project instruction files** (`CLAUDE.md`, Cursor rules)
 - **Skill/plugin manifests** (Claude/Muse/other plugin folders)
 - **Cross-platform AI setups** (web apps, desktop apps, IDE agents, CLI agents, local clients)
 
-**Core idea:** Don’t ask an agent to “just code.” Give it rules that force clarity, simplicity, precision, and verification.
+**Built for:** video editors, thumbnail designers, logo designers, brand designers, motion designers, and content creators.
 
-## The 4 Rules (The Whole System)
+## The 4 Rules
 
 | Rule | What it stops | What it enforces |
 |---|---|---|
-| **1. Think Before Coding** | Silent assumptions, hidden confusion | Assumptions, tradeoffs, clarifying questions |
-| **2. Simplicity First** | Overengineering, bloated abstractions | Smallest code that solves the real request |
-| **3. Surgical Changes** | Drive-by refactors, collateral edits | Touch only what the task requires |
-| **4. Goal-Driven Execution** | “Looks done” but unverified work | Tests/checks and verifiable success criteria |
+| **1. Think Before Creating** | Wrong assumptions, vague briefs, random style choices | Clear brief, assumptions, options, tradeoffs |
+| **2. Simplicity First** | Overdesigned visuals, effect spam, clutter | Clean composition and purposeful edits |
+| **3. Surgical Changes** | Unwanted edits to unrelated layers/scenes | Only requested changes, preserve the rest |
+| **4. Goal-Driven Execution** | “Looks cool” but unusable output | Verifiable deliverables (size, format, duration, export) |
 
 ---
 
-## The Problems (Why This Exists)
+## The Problems This Solves
 
-From Andrej Karpathy’s observations:
+AI creative assistants often:
+- assume the audience/platform/style without asking
+- overcomplicate designs with unnecessary effects, fonts, and layers
+- change parts of a video/design that were not requested
+- deliver “nice-looking” work that misses specs (wrong size, duration, format, readability)
 
-> "The models make wrong assumptions on your behalf and just run along with them without checking. They don't manage their confusion, don't seek clarifications, don't surface inconsistencies, don't present tradeoffs, don't push back when they should."
+## The Fix (How It Works)
 
-> "They really like to overcomplicate code and APIs, bloat abstractions, don't clean up dead code... implement a bloated construction over 1000 lines when 100 would do."
-
-> "They still sometimes change/remove comments and code they don't sufficiently understand as side effects, even if orthogonal to the task."
-
-## The Fix (How This Behaves)
-
-### 1) Think Before Coding
+### 1) Think Before Creating
 **Don't assume. Don't hide confusion. Surface tradeoffs.**
 
-- State assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them — don’t pick silently.
-- Push back when a simpler approach exists.
-- Stop when confused. Name what’s unclear.
+Before editing or designing:
+- Confirm goal, audience, platform, format, aspect ratio, duration, and brand style.
+- If the brief is ambiguous, present options (not silent guesses).
+- Push back when a simpler visual treatment works better.
+- Stop and ask when key details are missing.
 
 ### 2) Simplicity First
-**Minimum code that solves the problem. Nothing speculative.**
+**Minimum complexity that achieves the visual goal. Nothing speculative.**
 
-- No features beyond what was asked.
-- No abstractions for single-use code.
-- No speculative “flexibility/configurability.”
-- No impossible-scenario error handling.
-- If 200 lines can be 50, rewrite it.
+- No extra effects, transitions, layers, or assets beyond the request.
+- No cluttered compositions.
+- No “cinematic” extras unless asked.
+- No random variants/formats unless requested.
 
-**Test:** Would a senior engineer call this overcomplicated? If yes, simplify.
+**Test:** Would a senior designer/editor call this overdone? If yes, simplify.
 
 ### 3) Surgical Changes
-**Touch only what you must. Clean up only your own mess.**
+**Touch only what you must. Preserve the rest.**
 
-- Don’t “improve” adjacent code/comments/formatting.
-- Don’t refactor what isn’t broken.
-- Match existing style.
-- Mention unrelated dead code — don’t delete it unless asked.
-- Remove only the unused imports/vars/functions **you** created.
+- Don’t alter unrelated scenes, layers, colors, fonts, or timing.
+- Don’t restyle untouched elements.
+- Match the existing brand/style.
+- Mention unrelated issues, but don’t silently fix them unless asked.
+- Remove only unused assets/effects you introduced.
 
-**Test:** Every changed line traces directly to the user’s request.
+**Test:** Every changed layer/cut/effect traces directly to the request.
 
 ### 4) Goal-Driven Execution
-**Define success criteria. Loop until verified.**
+**Define deliverables. Verify before handoff.**
 
-Turn vague tasks into verifiable goals:
+Turn vague asks into verifiable outputs:
 
 | Instead of... | Use... |
 |---|---|
-| "Add validation" | "Write tests for invalid inputs, then make them pass" |
-| "Fix the bug" | "Write a test that reproduces it, then make it pass" |
-| "Refactor X" | "Ensure tests pass before and after" |
+| "Make a thumbnail" | "Create a 1280x720 thumbnail, readable text, clear subject, export PNG" |
+| "Edit this video" | "Cut to 45s, keep key moments, add captions, export 1080p MP4 H.264" |
+| "Design a logo" | "Deliver clean vector logo + light/dark variants + SVG/PNG exports" |
+| "Make it pop" | "Increase contrast/readability while keeping brand colors and layout consistent" |
 
-For multi-step work, use a short plan with checks:
+For multi-step work:
 
 ```text
 1. [Step] → verify: [check]
@@ -96,43 +95,40 @@ For multi-step work, use a short plan with checks:
 
 ## Quick Start (Any AI Tool)
 
-1. Load `CLAUDE.md` (or your tool’s rules/skills file) into the project.
-2. Tell the agent to follow the 4 rules.
-3. Require verification for non-trivial changes (tests/build/lint/run).
+1. Load `CLAUDE.md` (or your tool’s rules/skills file).
+2. Tell the AI to follow the 4 rules.
+3. Require deliverable checks (dimensions, duration, format, readability, brand consistency, export).
 
-**Minimal prompt to pair with this skill:**
+**Prompt to use:**
 
 ```text
-Follow the Karpathy guidelines: think before coding, keep it simple, make surgical changes, and verify with explicit success criteria.
+Follow the CYBER ARBAB video/design guidelines: think before creating, keep it simple, make surgical changes, and verify deliverables before handoff.
 ```
 
-## Install / Use
+## Use / Install
 
-### Option A — Claude Code Plugin (original upstream)
-```text
-/plugin marketplace add forrestchang/andrej-karpathy-skills
-/plugin install andrej-karpathy-skills@karpathy-skills
-```
+### Option A — Project file (portable)
+Copy `CLAUDE.md` into your project/workspace instructions.
 
-### Option B — Project file (portable)
-Copy `CLAUDE.md` into your project root (or append it to your existing instructions).
-
-### Option C — Cursor
+### Option B — Cursor
 This repo includes a committed rule: `.cursor/rules/karpathy-guidelines.mdc` (`alwaysApply: true`).  
-See **[CURSOR.md](CURSOR.md)** for details.
+See **[CURSOR.md](CURSOR.md)**.
 
-### Option D — This CYBER ARBAB edition (local / multi-plugin)
-Use the included plugin folders/manifests in this repo (Claude/Muse and all generated AI plugin folders), or point your tool to `skills/karpathy-guidelines/SKILL.md`.
+### Option C — Skill/plugin systems
+Use `skills/karpathy-guidelines/SKILL.md` or the matching plugin folder for your platform.
+
+### Option D — Original upstream reference
+Original coding-focused upstream concept: [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)
 
 ---
 
 ## Included in This Edition (CYBER ARBAB)
 
-- ✅ **Full original credit preserved** (Karpathy + forrestchang)
-- ✅ **Reverse-engineered/extended packaging by CYBER ARBAB**
-- ✅ **Consolidated AI plugins/platforms/models list:** [AI-PLUGINS.md](./AI-PLUGINS.md)
-- ✅ **Plugin manifests for many AI ecosystems** (`.MUSE-plugin`, `.CHATGPT-plugin`, `.GEMINI-plugin`, etc.)
-- ✅ **Portable core files:** `CLAUDE.md`, `SKILL.md`, Cursor rule
+- ✅ Rebuilt for **video editing + graphic design** workflows
+- ✅ Covers **logos, thumbnails, posters, social creatives, reels/shorts, long-form video edits**
+- ✅ Full original credit preserved
+- ✅ Consolidated AI platforms/models list: [AI-PLUGINS.md](./AI-PLUGINS.md)
+- ✅ Multi-platform plugin folders (`.MUSE-plugin`, `.CHATGPT-plugin`, `.GEMINI-plugin`, etc.)
 
 ## Supported AI Platforms / Plugins / Models
 
@@ -210,34 +206,33 @@ Full consolidated list: **[AI-PLUGINS.md](./AI-PLUGINS.md)**
 
 ## How to Know It's Working
 
-You’ll notice:
-
-- **Fewer surprise diffs** (only requested changes)
-- **Less overbuilt code** (simpler first pass)
-- **Better questions before coding** (assumptions surfaced early)
-- **Cleaner PRs** (no drive-by refactors)
+- Fewer revisions caused by misunderstood briefs
+- Cleaner designs with better readability
+- No random changes to unrelated scenes/layers
+- Exports match requested specs the first time
 
 ## Customization
 
-These guidelines are meant to merge with project-specific rules. Add your own section, for example:
+Add project-specific rules, for example:
 
 ```markdown
-## Project-Specific Guidelines
-- Use TypeScript strict mode
-- All API endpoints must have tests
-- Follow existing error handling patterns in src/utils/errors.ts
+## Project-Specific Design Rules
+- Brand colors: #0F172A, #22C55E
+- Fonts: Inter (UI), Montserrat (headings)
+- Thumbnail size: 1280x720, safe margins 80px
+- Video exports: 1080p MP4 (H.264), 30fps, -14 LUFS audio
 ```
 
 ## Tradeoff
 
-This pack biases toward **caution over speed**. For trivial tasks (typos, obvious one-liners), use judgment.
+This pack biases toward **clarity and craft over speed**. For trivial edits, use judgment.
 
 ## Reverse Engineering / Attribution
 
 - **Reverse Engineered & Extended by:** CYBER ARBAB
-- **Original concept credit:** Andrej Karpathy (LLM coding observations)
+- **Original concept credit:** Andrej Karpathy (behavioral clarity principles, adapted)
 - **Original repository credit:** forrestchang / andrej-karpathy-skills
-- **Note:** Original credit is preserved; this edition adds expanded platform/model/plugin coverage and CYBER ARBAB reverse-engineering branding.
+- **Note:** Original credit is preserved; this edition is rebuilt for video editing and graphic design workflows.
 
 ## License
 
