@@ -1,0 +1,1 @@
+# andrej-karpathy-skills-main-rea-video-editing-desinging
