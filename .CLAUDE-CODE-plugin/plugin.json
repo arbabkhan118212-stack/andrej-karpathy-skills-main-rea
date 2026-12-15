@@ -1,0 +1,23 @@
+﻿{
+  "name": "cyber-arbab-karpathy-skills",
+  "platform": "CLAUDE-CODE",
+  "description": "Reverse engineered & extended by CYBER ARBAB. Behavioral guidelines to reduce common LLM coding mistakes (original credit: Andrej Karpathy observations; original repo by forrestchang). Expanded for all major AI apps, IDEs, CLI agents, and models.",
+  "version": "1.1.0",
+  "author": {
+    "name": "CYBER ARBAB"
+  },
+  "license": "MIT",
+  "keywords": [
+    "guidelines",
+    "best-practices",
+    "coding",
+    "karpathy",
+    "cyber-arbab",
+    "reverse-engineered",
+    "claude-code",
+    "mcp",
+    "skills",
+    "all-ai-plugins"
+  ],
+  "skills": ["./skills/karpathy-guidelines"]
+}
