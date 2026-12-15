@@ -1,10 +1,18 @@
-# CYBER ARBAB — AI Video & Graphic Design Guidelines (Reverse Engineered Edition)
+﻿# CYBER ARBAB — AI Video & Graphic Design Guidelines (Reverse Engineered Edition)
 
 > **Reverse Engineered & Extended by CYBER ARBAB**  
 > **Original credit preserved:** Andrej Karpathy behavioral clarity principles (adapted) • Original repo: [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) • [X: @jiayuan_jy](https://x.com/jiayuan_jy)  
 > This edition keeps original credit and rebuilds the system for **video editing, graphic design, logos, thumbnails, social creatives, and video production workflows**.
 
 A universal, high-signal guideline pack that makes AI creative assistants behave better: **less guesswork, less clutter, fewer accidental edits, more deliverable-ready outputs**.
+
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![AI Guidelines](https://img.shields.io/badge/AI-Guidelines-blue.svg)
+![Video Editing](https://img.shields.io/badge/Video-Editing-orange.svg)
+![Graphic Design](https://img.shields.io/badge/Graphic-Design-purple.svg)
+![CYBER ARBAB](https://img.shields.io/badge/Reverse%20Engineered%20by-CYBER%20ARBAB-black.svg)
+
+**Keywords:** AI video editing guidelines, AI graphic design workflow, thumbnail design prompt system, logo design AI rules, YouTube thumbnail AI, social media design AI, video editor AI assistant, prompt engineering for designers, creative AI skill pack, AI design system prompts.
 
 English | [简体中文](./README.zh.md)
 
@@ -227,6 +235,26 @@ Add project-specific rules, for example:
 
 This pack biases toward **clarity and craft over speed**. For trivial edits, use judgment.
 
+## Who This Is For
+
+- Video editors using AI (short-form, long-form, reels, YouTube, TikTok)
+- Graphic designers using AI (logos, thumbnails, posters, banners, ads)
+- Content creators who need consistent, spec-accurate outputs
+- Teams building AI design/video workflows with Claude, ChatGPT, Gemini, Cursor, OpenCode, and other tools
+
+## Use Cases
+
+- YouTube thumbnail design with clear brief + export specs
+- Logo design with clean vector deliverables and variants
+- Social media post/carousel design with brand consistency
+- Short-form video editing (Reels/Shorts/TikTok) with verified duration/format
+- Long-form video editing with surgical cuts and caption/subtitle rules
+- Brand asset generation without overdesign or random style drift
+
+## SEO Keywords / GitHub Topics
+
+i-video-editing ideo-editing-ai graphic-design-ai 	humbnail-design logo-design i-design-guidelines prompt-engineering creative-ai youtube-thumbnail social-media-design claude-skills cursor-rules i-workflow design-system ideo-production content-creation cyber-arbab
+
 ## Reverse Engineering / Attribution
 
 - **Reverse Engineered & Extended by:** CYBER ARBAB
@@ -237,3 +265,5 @@ This pack biases toward **clarity and craft over speed**. For trivial edits, use
 ## License
 
 MIT
+
+
